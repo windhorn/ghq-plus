@@ -36,7 +36,7 @@
     "@raycast/eslint-config": "^2.2.0",
     "@types/node": "26.6.5",
     "@types/react": "19.3.0",
-    "eslint": "^10.5.0",
+    "eslint": "^10.17.0",
     "prettier": "^3.8.5",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
